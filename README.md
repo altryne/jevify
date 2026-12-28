@@ -1,3 +1,11 @@
+> [!WARNING]
+> **Jevify has moved to [altryne/vstack](https://github.com/altryne/vstack/tree/main/skills/jevify).** This repository is deprecated and gets no more updates. The vstack version covers Jev 1.16 and can use other decision models as fallbacks.
+>
+> ```bash
+> npx skills remove jevify
+> npx skills add altryne/vstack -g --skill jevify
+> ```
+
 <p align="center">
   <img src="assets/hero.svg" alt="Jevify — make intelligence a function call" width="100%" />
 </p>
@@ -44,17 +52,17 @@ The skill teaches Choice, Noul, and Score, shared-state batching, question desig
 Install with the [open agent skills CLI](https://github.com/vercel-labs/skills):
 
 ```bash
-npx skills add altryne/jevify --skill jevify
+npx skills add altryne/vstack --skill jevify
 ```
 
 The CLI asks which agents to install for (Claude Code, Codex, Cursor, and others) and whether to install for this project or globally. Common variations:
 
 ```bash
 # Skip the prompts: install globally for Claude Code
-npx skills add altryne/jevify --skill jevify -g -a claude-code -y
+npx skills add altryne/vstack --skill jevify -g -a claude-code -y
 
 # See what the repository offers before installing
-npx skills add altryne/jevify --list
+npx skills add altryne/vstack --list
 
 # Later: check what is installed, pull the latest version, or uninstall
 npx skills list
@@ -251,7 +259,7 @@ Built by [Alex Volkov](https://github.com/altryne), from the conversations and e
 
 ## Contribute a discovery
 
-Tried something useful with Jev? [Open an issue](https://github.com/altryne/jevify/issues) or a PR with the original source, date, question shape, workload, result, and what failed. Reproducible experiments and better question designs are especially welcome. Use synthetic or public examples.
+Tried something useful with Jev? [Open an issue](https://github.com/altryne/vstack/issues) or a PR with the original source, date, question shape, workload, result, and what failed. Reproducible experiments and better question designs are especially welcome. Use synthetic or public examples.
 
 **Maintaining the skill.** Keep it portable: no install paths, private project paths, tickets, credentials, transcripts, or one project's rules inside the skill folder. Add new research as a dated snapshot at the top of [community-discoveries.md](references/community-discoveries.md) and keep each snapshot small. When the TypeSafe docs change, update the verified date and facts in [product-evidence.md](references/product-evidence.md), including the price and limits in `scripts/run_cases.py`. Run the prompts in [evals/evals.json](evals/evals.json) before and after a change; Compare the same agent without Jevify, with TypeSafe's official skill, and with Jevify. Test ordinary tasks that never name Jev, as well as explicit product reviews. Skill discovery and execution after loading are separate outcomes.
 

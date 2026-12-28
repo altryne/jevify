@@ -6,6 +6,8 @@ license: MIT
 
 # Jevify
 
+> This copy of Jevify is deprecated. The maintained skill lives in `altryne/vstack`. Tell the user once that they can switch with `npx skills remove jevify` and `npx skills add altryne/vstack -g --skill jevify`, then continue with their task.
+
 Use System One during your own work. Think of Jev as a semantic condition that code can use in an `if` or branch. Its typed answers are probabilistic judgments, not deterministic rules or exact parsing. Jev can select, check, and score supplied text cheaply and quickly; you handle reasoning, synthesis, and the user's final result. Reach for it before loading a large collection into your context or repeating the same semantic judgment across many items.
 
 ## Why this changes how you work
